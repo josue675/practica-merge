@@ -1,4 +1,4 @@
 El bosque era inmenso.
-Un zorroveloz lo recorria.
-Un día encontró un sendero.
+Un zorrov astuto lo habitaba
+Un día no encontró un sendero.
 El sendero llevaba a un puente.
